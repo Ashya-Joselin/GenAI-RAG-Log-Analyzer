@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs.txt
+.env
+venv/
+.venv/
+faiss_index/
